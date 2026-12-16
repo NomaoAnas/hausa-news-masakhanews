@@ -1,0 +1,5 @@
+.ipynb_checkpoints/
+__pycache__/
+meilleur_modele/
+*.safetensors
+*.bin
